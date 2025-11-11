@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cinematic Theme Switcher</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Glow & Flare -->
+  <div class="glow"></div>
+  <div class="flare"></div>
+
+  <!-- Theme Container -->
+  <div class="theme-container">
+    <button id="theme-switcher-button"
+            aria-haspopup="true"
+            aria-expanded="false"
+            aria-controls="theme-dropdown">
+      Switch Theme
+    </button>
+
+    <ul id="theme-dropdown" role="menu" aria-labelledby="theme-switcher-button" hidden>
+      <li id="theme-neo-noir" role="menuitem">neo-noir</li>
+      <li id="theme-sunset" role="menuitem">sunset</li>
+      <li id="theme-cyberpunk" role="menuitem">cyberpunk</li>
+      <li id="theme-ocean" role="menuitem">ocean</li>
+      <li id="theme-forest" role="menuitem">forest</li>
+      <li id="theme-midnight" role="menuitem">midnight</li>
+    </ul>
+
+    <span aria-live="polite">Default theme loaded.</span>
+  </div>
+
+  <!-- Ambient Containers for each theme -->
+  <div id="ocean-effects" class="theme-effects"></div>
+  <div id="forest-effects" class="theme-effects"></div>
+  <div id="sunset-effects" class="theme-effects"></div>
+  <div id="midnight-effects" class="theme-effects"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
